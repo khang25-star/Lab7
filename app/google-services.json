@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "805337754059",
+    "project_id": "loadimage-ba261",
+    "storage_bucket": "loadimage-ba261.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805337754059:android:f45e2164bf1a42071d6e4e",
+        "android_client_info": {
+          "package_name": "com.example.load_image"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmrMEDF7k5u-7ozVcWwtps122Ehzzkq2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
